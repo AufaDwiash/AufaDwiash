@@ -22,20 +22,20 @@
 
 <img align="right" width="300" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AufaDwiash&theme=tokyonight&hide_border=true&layout=compact&include_all_commits=false&count_private=false" alt="Top Languages" />
 
-- 🔭 Currently improving my skills in **UI/UX design** and building modern web apps with **Laravel**
-- 📱 Exploring **Kotlin** for building clean, modern Android applications
-- 🏛️ Growing into a **Software Architect** — designing systems that are scalable, maintainable, and easy to evolve
-- 👯 Looking to collaborate on creative projects that combine **beautiful design** and **clean backend logic**
-- 🤝 Looking for help with **advanced Laravel techniques** and **frontend frameworks**
-- 🌱 Learning to craft better **user experiences** and more **intuitive interfaces**
-- 💬 Ask me about **UI/UX, Laravel, Kotlin, or software architecture**
-- ⚡ Fun fact: I enjoy designing interfaces that not only look good but also *feel* right — making every click and page transition satisfying! 😄
+-  Currently improving my skills in **UI/UX design** and building modern web apps with **Laravel**
+-  Exploring **Kotlin** for building clean, modern Android applications
+-  Growing into a **Software Architect** — designing systems that are scalable, maintainable, and easy to evolve
+-  Looking to collaborate on creative projects that combine **beautiful design** and **clean backend logic**
+-  Looking for help with **advanced Laravel techniques** and **frontend frameworks**
+-  Learning to craft better **user experiences** and more **intuitive interfaces**
+-  Ask me about **UI/UX, Laravel, Kotlin, or software architecture**
+-  Fun fact: I enjoy designing interfaces that not only look good but also *feel* right — making every click and page transition satisfying! 😄
 
 <br clear="right" />
 
 ---
 
-## 💻 Tech Stack
+##  Tech Stack
 
 <table>
   <tr>
@@ -77,21 +77,21 @@
 
 ---
 
-## 🏛️ Software Architecture
+##  Software Architecture
 
 > *"Good architecture makes the system easy to understand, easy to develop, and easy to maintain."*
 
 | Area | What I practice |
 |------|-----------------|
-| 🧱 **Patterns** | MVC (Laravel), MVVM (Kotlin/Android), Repository & Service Layer |
-| 🧼 **Principles** | SOLID, Clean Architecture, Separation of Concerns |
-| 🔌 **API Design** | RESTful APIs connecting web & mobile clients |
-| 🗄️ **Data** | Relational database design & normalization (MySQL) |
-| 🎨 **Design → Code** | Turning Figma designs into consistent, reusable components |
+|  **Patterns** | MVC (Laravel), MVVM (Kotlin/Android), Repository & Service Layer |
+|  **Principles** | SOLID, Clean Architecture, Separation of Concerns |
+|  **API Design** | RESTful APIs connecting web & mobile clients |
+|  **Data** | Relational database design & normalization (MySQL) |
+|  **Design → Code** | Turning Figma designs into consistent, reusable components |
 
 ---
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=AufaDwiash&theme=tokyonight&hide_border=true&show_icons=true&include_all_commits=false&count_private=false" alt="GitHub Stats" />
