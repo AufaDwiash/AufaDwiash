@@ -3,7 +3,7 @@
 <!-- ============================================================ -->
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,45:1E3A8A,75:7C3AED,100:22D3EE&height=240&section=header&text=AUFA%20DWIAS%20H.&fontSize=58&fontColor=E2E8F0&fontAlignY=38&desc=Building%20Ideas%20Into%20Digital%20Solutions&descSize=18&descAlignY=58&descColor=22D3EE&animation=fadeIn&stroke=22D3EE&strokeWidth=1" alt="AUFA DWIAS H. — Building Ideas Into Digital Solutions" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,45:1E3A8A,75:7C3AED,100:22D3EE&height=240&section=header&text=AUFA%20DWIASH%20.&fontSize=58&fontColor=E2E8F0&fontAlignY=38&desc=Building%20Ideas%20Into%20Digital%20Solutions&descSize=18&descAlignY=58&descColor=22D3EE&animation=fadeIn&stroke=22D3EE&strokeWidth=1" alt="AUFA DWIASH — Building Ideas Into Digital Solutions" />
 </p>
 
 <p align="center">
@@ -151,14 +151,14 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/AufaDwiash/futsal-baru">
-        <img width="100%" src="https://opengraph.githubassets.com/1/AufaDwiash/futsal-baru" alt="Go-Futsal repository preview" />
+      <a href="https://github.com/AufaDwiash/Futsal_Management_System ">
+        <img width="100%" src="https://opengraph.githubassets.com/1/AufaDwiash/Futsal_Management_System " alt="Go-Futsal repository preview" />
       </a>
       <h3>Go-Futsal</h3>
       <p>Futsal court booking management system — schedules, reservations and admin management.</p>
       <img src="https://skillicons.dev/icons?i=laravel,php,mysql,vite&perline=6" height="34" alt="Laravel, PHP, MySQL, Vite" />
       <br/><br/>
-      <a href="https://github.com/AufaDwiash/futsal-baru"><img src="https://img.shields.io/badge/View%20Repository-0B1120?style=for-the-badge&logo=github&logoColor=22D3EE" alt="View Repository" /></a>
+      <a href="https://github.com/AufaDwiash/Futsal_Management_System "><img src="https://img.shields.io/badge/View%20Repository-0B1120?style=for-the-badge&logo=github&logoColor=22D3EE" alt="View Repository" /></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/AufaDwiash/tracer-study">
