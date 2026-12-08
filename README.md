@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/AufaDwiash">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&multiline=false&width=640&height=50&lines=Laravel+Developer;PHP+Developer;Android+Developer;Website+Developer;UI%2FUX+Enthusiast" alt="Kotlin Android Developer · Software Developer · UI/UX Enthusiast" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&multiline=false&width=640&height=50&lines=Website+Developer;Android+Developer;Website+Developer;UI%2FUX+Enthusiast" alt="Kotlin Android Developer · Software Developer · UI/UX Enthusiast" />
   </a>
 </p>
 
