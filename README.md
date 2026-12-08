@@ -3,18 +3,17 @@
 <!-- ============================================================ -->
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,45:1E3A8A,75:7C3AED,100:22D3EE&height=240&section=header&text=AUFA%20DWIASH%20.&fontSize=58&fontColor=E2E8F0&fontAlignY=38&desc=Building%20Ideas%20Into%20Digital%20Solutions&descSize=18&descAlignY=58&descColor=22D3EE&animation=fadeIn&stroke=22D3EE&strokeWidth=1" alt="AUFA DWIASH — Building Ideas Into Digital Solutions" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,45:1E3A8A,75:7C3AED,100:22D3EE&height=240&section=header&text=AUFA%20DWIASH%20&fontSize=58&fontColor=E2E8F0&fontAlignY=38&desc=Building%20Ideas%20Into%20Digital%20Solutions&descSize=18&descAlignY=58&descColor=22D3EE&animation=fadeIn&stroke=22D3EE&strokeWidth=1" alt="AUFA DWIASH — Building Ideas Into Digital Solutions" />
 </p>
 
 <p align="center">
   <a href="https://github.com/AufaDwiash">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&multiline=false&width=640&height=50&lines=Laravel+Developer;PHP+Developer;Kotlin+Android+Developer;Software+Developer;UI%2FUX+Enthusiast" alt="Laravel Developer · PHP Developer · Kotlin Android Developer · Software Developer · UI/UX Enthusiast" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&multiline=false&width=640&height=50&lines=Laravel+Developer;PHP+Developer;Android+Developer;Website+Developer;UI%2FUX+Enthusiast" alt="Kotlin Android Developer · Software Developer · UI/UX Enthusiast" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/AufaDwiash"><img src="https://img.shields.io/github/followers/AufaDwiash?label=Followers&logo=github&style=for-the-badge&color=7C3AED&labelColor=0B1120" alt="GitHub Followers" /></a>
-  <a href="https://visitcount.itsvg.in"><img src="https://visitcount.itsvg.in/api?id=AufaDwiash&label=Profile%20Views&color=6&icon=5&pretty=true" alt="Profile Views" /></a>
   <a href="https://github.com/AufaDwiash?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-22D3EE?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1120" alt="Repositories" /></a>
 </p>
 
