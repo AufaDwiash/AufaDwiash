@@ -151,9 +151,9 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/AufaDwiash/Futsal_Management_System ">
-        <img width="100%" src="https://opengraph.githubassets.com/1/AufaDwiash/Futsal_Management_System " alt="Go-Futsal repository preview" />
+        <img width="100%" src="https://opengraph.githubassets.com/1/AufaDwiash/Futsal_Management_System " alt="Futsal_Management_System  repository preview" />
       </a>
-      <h3>Go-Futsal</h3>
+      <h3>Futsal_Management_System </h3>
       <p>Futsal court booking management system — schedules, reservations and admin management.</p>
       <img src="https://skillicons.dev/icons?i=laravel,php,mysql,vite&perline=6" height="34" alt="Laravel, PHP, MySQL, Vite" />
       <br/><br/>
