@@ -54,7 +54,7 @@
       <table width="100%">
         <tr>
           <td width="56" align="center"><img src="https://img.shields.io/badge/-%20-0B1120?style=for-the-badge&logo=googlescholar&logoColor=22D3EE" alt="Education" /></td>
-          <td><b>Informatics Engineering Student</b><br/><sub>Politeknik Negeri Jember — PSDKU Sidoarjo</sub></td>
+          <td><b>Informatics Engineering Student</b><br/><sub>Jember State Polytechnic</sub></td>
         </tr>
         <tr>
           <td align="center"><img height="40" src="https://skillicons.dev/icons?i=laravel" alt="Laravel" /></td>
